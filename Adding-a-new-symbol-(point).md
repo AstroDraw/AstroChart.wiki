@@ -1,7 +1,7 @@
 AstroChart knows how to render the following symbols:  
 `Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto, Chiron, Lilith, NNode`
 
-We want to have more symbols to make AstroChart better for anyone, so if you need a new symbol please open an [issue](https://github.com/AstroDraw/AstroChart/issues/new/choose).  
+We want to have more symbols to make AstroChart better for anyone, so if you need a new symbol please open an [issue](https://github.com/AstroDraw/AstroChart/issues/new?assignees=&labels=symbol+request&template=symbol_request.md&title=).  
 
 ## Adding a new symbol  
 
